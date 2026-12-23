@@ -1,0 +1,8 @@
+.venvs/
+runs/
+sources/
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+plots/

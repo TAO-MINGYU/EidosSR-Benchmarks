@@ -1,0 +1,7 @@
+EidosSR Benchmarks
+Copyright 2026 Mingyu Tao
+
+The author-developed programs are distributed under Apache License 2.0.
+The benchmark adapters have been adapted for standalone use and the EidosSR
+0.1.0 interface. The license does not replace the terms of source datasets,
+third-party solvers or model weights. See docs/DATA.md for attribution.

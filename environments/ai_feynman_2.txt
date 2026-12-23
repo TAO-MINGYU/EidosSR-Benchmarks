@@ -1,0 +1,17 @@
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.5.2
+sympy==1.13.3
+psutil
+tqdm
+matplotlib
+PyYAML
+torch==2.2.2
+torchvision==0.17.2
+pathos
+progress
+seaborn
+sortedcontainers
+setuptools<70
+wheel

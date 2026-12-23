@@ -1,0 +1,9 @@
+numpy==2.2.6
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.9.1
+psutil
+cmake==3.31.6
+ninja==1.11.1.4
+scikit-build-core==0.11.6
+nanobind==2.11.0

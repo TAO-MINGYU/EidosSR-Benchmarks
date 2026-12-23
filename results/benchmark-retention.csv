@@ -1,0 +1,5 @@
+method,criterion,count600,count300,both,lost,gained
+EidosSR,recovery,2300,2222,2216,84,6
+EidosSR,prediction,2783,2721,2711,72,10
+PySR,recovery,1909,1884,1858,51,26
+PySR,prediction,2517,2501,2462,55,39

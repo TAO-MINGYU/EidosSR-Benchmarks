@@ -1,0 +1,69 @@
+{
+  "pysr": {
+    "precision": 64,
+    "populations": 31,
+    "population_size": 27,
+    "maxsize": 30,
+    "numeric_export": "native CSV operation order, no symbolic rewriting"
+  },
+  "operon": {
+    "population_size": 1000,
+    "optimizer_iterations": 10,
+    "optimizer": "lm",
+    "objectives": [
+      "mse",
+      "length"
+    ],
+    "native_scalar": "Float64 required and checked on import"
+  },
+  "dsr": {
+    "batch_size": 100,
+    "protected": false,
+    "function_set": [
+      "add",
+      "sub",
+      "mul",
+      "div",
+      "sin",
+      "cos",
+      "exp",
+      "log",
+      "sqrt",
+      "const"
+    ],
+    "gp_meld": false
+  },
+  "gplearn": {
+    "population_size": 1000,
+    "metric": "mse",
+    "exp": "ordinary NumPy exp via native make_function",
+    "protected_native": [
+      "div",
+      "log",
+      "sqrt"
+    ]
+  },
+  "ai_feynman_2": {
+    "BF_ops_file_type": "14ops.txt",
+    "polyfit_deg": 3,
+    "NN_epochs": 100,
+    "test_percentage": 0,
+    "gradient_guard": "scaled float64 for degenerate gradients; regular native path unchanged"
+  },
+  "tf4sr": {
+    "decode": "single greedy with valid input-variable and tree-completion mask",
+    "max_tokens": 30,
+    "constants": "shared positive C matching native symbol assumptions; train-only max_nfev200",
+    "pretrained": true,
+    "overlap": "unknown; separate pretrained stratum; no unseen-formula claim"
+  },
+  "eidossr": {
+    "precision": 64,
+    "populations": 31,
+    "population_size": 27,
+    "maxsize": 30,
+    "numeric_export": "native CSV operation order, no symbolic rewriting",
+    "optimizer_algorithm": "LeastSquaresBFGS",
+    "feature_sampling": "relevance"
+  }
+}

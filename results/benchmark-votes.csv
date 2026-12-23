@@ -1,0 +1,25 @@
+seconds,method,criterion,wins,ties,losses
+900,Operon,prediction,226,90,8
+900,Operon,recovery_first,104,208,12
+900,PySR,prediction,102,210,12
+900,PySR,recovery_first,110,202,12
+900,DSR,prediction,212,106,6
+900,DSR,recovery_first,206,111,7
+900,AI Feynman 2.0,prediction,221,95,8
+900,AI Feynman 2.0,recovery_first,201,115,8
+900,gplearn,prediction,272,46,6
+900,gplearn,recovery_first,282,36,6
+900,TF4SR,prediction,247,22,0
+900,TF4SR,recovery_first,260,9,0
+600,Operon,prediction,222,94,8
+600,Operon,recovery_first,125,186,13
+600,PySR,prediction,126,186,12
+600,PySR,recovery_first,140,172,12
+600,DSR,prediction,224,93,7
+600,DSR,recovery_first,222,95,7
+300,Operon,prediction,219,91,14
+300,Operon,recovery_first,116,192,16
+300,PySR,prediction,120,186,18
+300,PySR,recovery_first,134,175,15
+300,DSR,prediction,240,74,10
+300,DSR,recovery_first,243,73,8

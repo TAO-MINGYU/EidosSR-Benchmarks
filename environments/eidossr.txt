@@ -1,0 +1,2 @@
+https://github.com/TAO-MINGYU/EidosSR/releases/download/0.1.0/eidossr-0.1.0-py3-none-any.whl
+psutil
